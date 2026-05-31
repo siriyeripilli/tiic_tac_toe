@@ -1,4 +1,4 @@
-<img width="677" height="861" alt="image" src="https://github.com/user-attachments/assets/2cf46c70-a2d3-476d-8fe4-76e30d4ae0d6" /># Smart Tic Tac Toe
+# Smart Tic Tac Toe
 
 A modern Tic Tac Toe game built using Python and CustomTkinter.
 
